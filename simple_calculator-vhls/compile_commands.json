@@ -1,0 +1,52 @@
+[
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=simple_calculator",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\simple_calculator.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\simple_calculator.cpp"
+  },
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=simple_calculator",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\display_digits.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\display_digits.cpp"
+  },
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\include",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\simple_calculator_sw.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\simple_calculator_sw.cpp"
+  },
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\include",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\simple_calculator-tb.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\simple_calculator-vhls\\simple_calculator-tb.cpp"
+  }
+]

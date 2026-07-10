@@ -1,0 +1,1190 @@
+<profile>
+    <ReportVersion>
+        <Version>2025.2</Version>
+    </ReportVersion>
+    <UserAssignments>
+        <unit>ns</unit>
+        <ProductFamily>artix7</ProductFamily>
+        <Part>xc7a35t-cpg236-1</Part>
+        <TopModelName>eightbit_adder</TopModelName>
+        <TargetClockPeriod>10.00</TargetClockPeriod>
+        <ClockUncertainty>2.70</ClockUncertainty>
+        <FlowTarget>vivado</FlowTarget>
+    </UserAssignments>
+    <PerformanceEstimates>
+        <PipelineType>no</PipelineType>
+        <SummaryOfTimingAnalysis>
+            <unit>ns</unit>
+            <EstimatedClockPeriod>6.846</EstimatedClockPeriod>
+        </SummaryOfTimingAnalysis>
+        <SummaryOfOverallLatency>
+            <unit>clock cycles</unit>
+            <Best-caseLatency>1</Best-caseLatency>
+            <Average-caseLatency>1</Average-caseLatency>
+            <Worst-caseLatency>1</Worst-caseLatency>
+            <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>10.000 ns</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>10.000 ns</Worst-caseRealTimeLatency>
+            <Interval-min>2</Interval-min>
+            <Interval-max>2</Interval-max>
+            <PerformancePragma>-</PerformancePragma>
+        </SummaryOfOverallLatency>
+        <SummaryOfViolations>
+            <IssueType>-</IssueType>
+            <ViolationType>-</ViolationType>
+            <SourceLocation>eightbit_adder.cpp:10</SourceLocation>
+        </SummaryOfViolations>
+    </PerformanceEstimates>
+    <AreaEstimates>
+        <Resources>
+            <FF>3</FF>
+            <LUT>87</LUT>
+            <BRAM_18K>0</BRAM_18K>
+            <DSP>0</DSP>
+            <URAM>0</URAM>
+        </Resources>
+        <AvailableResources>
+            <BRAM_18K>100</BRAM_18K>
+            <DSP>90</DSP>
+            <FF>41600</FF>
+            <LUT>20800</LUT>
+            <URAM>0</URAM>
+        </AvailableResources>
+    </AreaEstimates>
+    <InterfaceSummary>
+        <RtlPorts>
+            <name>ap_clk</name>
+            <Object>eightbit_adder</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_rst</name>
+            <Object>eightbit_adder</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_start</name>
+            <Object>eightbit_adder</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_done</name>
+            <Object>eightbit_adder</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_idle</name>
+            <Object>eightbit_adder</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_ready</name>
+            <Object>eightbit_adder</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_hs</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a0</name>
+            <Object>a0</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a1</name>
+            <Object>a1</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a2</name>
+            <Object>a2</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a3</name>
+            <Object>a3</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a4</name>
+            <Object>a4</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a5</name>
+            <Object>a5</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a6</name>
+            <Object>a6</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>a7</name>
+            <Object>a7</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b0</name>
+            <Object>b0</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b1</name>
+            <Object>b1</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b2</name>
+            <Object>b2</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b3</name>
+            <Object>b3</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b4</name>
+            <Object>b4</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b5</name>
+            <Object>b5</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b6</name>
+            <Object>b6</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b7</name>
+            <Object>b7</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d0</name>
+            <Object>d0</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d0_ap_vld</name>
+            <Object>d0</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d1</name>
+            <Object>d1</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d1_ap_vld</name>
+            <Object>d1</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d2</name>
+            <Object>d2</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d2_ap_vld</name>
+            <Object>d2</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d3</name>
+            <Object>d3</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d3_ap_vld</name>
+            <Object>d3</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d4</name>
+            <Object>d4</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d4_ap_vld</name>
+            <Object>d4</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d5</name>
+            <Object>d5</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d5_ap_vld</name>
+            <Object>d5</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d6</name>
+            <Object>d6</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d6_ap_vld</name>
+            <Object>d6</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d7</name>
+            <Object>d7</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>d7_ap_vld</name>
+            <Object>d7</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>cout</name>
+            <Object>cout</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>cout_ap_vld</name>
+            <Object>cout</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_vld</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+    </InterfaceSummary>
+    <RTLDesignHierarchy>
+        <TopModule MAX_DEPTH="2">
+            <ModuleName>eightbit_adder</ModuleName>
+            <BindInstances>c0_fu_229_p2 d0 xor_ln4_fu_242_p2 and_ln4_1_fu_248_p2 and_ln4_2_fu_254_p2 d1 c1_fu_267_p2 xor_ln4_1_fu_273_p2 and_ln4_3_fu_279_p2 and_ln4_4_fu_284_p2 d2 c2_fu_297_p2 xor_ln4_2_fu_302_p2 and_ln4_5_fu_308_p2 and_ln4_6_fu_314_p2 d3 c3_fu_327_p2 xor_ln4_3_fu_333_p2 and_ln4_7_fu_339_p2 and_ln4_8_fu_345_p2 d4 c4_fu_358_p2 xor_ln4_4_fu_364_p2 and_ln4_9_fu_370_p2 and_ln4_10_fu_376_p2 d5 c5_fu_389_p2 xor_ln4_5_fu_395_p2 and_ln4_11_fu_401_p2 and_ln4_12_fu_407_p2 d6 c6_fu_420_p2 xor_ln4_6_fu_426_p2 and_ln4_13_fu_432_p2 and_ln4_14_fu_438_p2 d7 cout</BindInstances>
+        </TopModule>
+    </RTLDesignHierarchy>
+    <ModuleInformation>
+        <Module>
+            <Name>eightbit_adder</Name>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>10.00</TargetClockPeriod>
+                    <ClockUncertainty>2.70</ClockUncertainty>
+                    <EstimatedClockPeriod>6.846</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1</Best-caseLatency>
+                    <Average-caseLatency>1</Average-caseLatency>
+                    <Worst-caseLatency>1</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>10.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>10.000 ns</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>2</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>eightbit_adder.cpp:10</SourceLocation>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>3</FF>
+                    <AVAIL_FF>41600</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>87</LUT>
+                    <AVAIL_LUT>20800</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>100</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>90</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="c0_fu_229_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="c0" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="d0" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln4_fu_242_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_1_fu_248_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_2_fu_254_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="d1" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="c1_fu_267_p2" SOURCE="eightbit_adder.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="c1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln4_1_fu_273_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln4_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_3_fu_279_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_4_fu_284_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="d2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln4_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="c2_fu_297_p2" SOURCE="eightbit_adder.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="c2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln4_2_fu_302_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln4_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_5_fu_308_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_6_fu_314_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="d3" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln4_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="c3_fu_327_p2" SOURCE="eightbit_adder.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="c3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln4_3_fu_333_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln4_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_7_fu_339_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_8_fu_345_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="d4" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln4_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="c4_fu_358_p2" SOURCE="eightbit_adder.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="c4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln4_4_fu_364_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln4_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_9_fu_370_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_10_fu_376_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="d5" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln4_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="c5_fu_389_p2" SOURCE="eightbit_adder.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="c5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln4_5_fu_395_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln4_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_11_fu_401_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_11" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_12_fu_407_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_12" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="d6" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln4_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="c6_fu_420_p2" SOURCE="eightbit_adder.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="c6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln4_6_fu_426_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln4_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_13_fu_432_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="and_ln4_14_fu_438_p2" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln4_14" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="d7" SOURCE="eightbit_adder.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln4_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="cout" SOURCE="eightbit_adder.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="c7" VISIBLE="false"/>
+            </BindNodes>
+        </Module>
+    </ModuleInformation>
+    <FIFOInformation/>
+    <UserConfigCommands/>
+    <Args>
+        <Arg ArgName="a0" index="0" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a0" name="a0" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="a1" index="1" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a1" name="a1" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="a2" index="2" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a2" name="a2" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="a3" index="3" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a3" name="a3" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="a4" index="4" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a4" name="a4" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="a5" index="5" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a5" name="a5" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="a6" index="6" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a6" name="a6" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="a7" index="7" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="a7" name="a7" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b0" index="8" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b0" name="b0" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b1" index="9" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b1" name="b1" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b2" index="10" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b2" name="b2" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b3" index="11" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b3" name="b3" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b4" index="12" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b4" name="b4" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b5" index="13" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b5" name="b5" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b6" index="14" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b6" name="b6" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b7" index="15" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="b7" name="b7" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d0" index="16" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d0" name="d0" usage="data" direction="out"/>
+                <hwRef type="port" interface="d0_ap_vld" name="d0_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d1" index="17" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d1" name="d1" usage="data" direction="out"/>
+                <hwRef type="port" interface="d1_ap_vld" name="d1_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d2" index="18" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d2" name="d2" usage="data" direction="out"/>
+                <hwRef type="port" interface="d2_ap_vld" name="d2_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d3" index="19" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d3" name="d3" usage="data" direction="out"/>
+                <hwRef type="port" interface="d3_ap_vld" name="d3_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d4" index="20" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d4" name="d4" usage="data" direction="out"/>
+                <hwRef type="port" interface="d4_ap_vld" name="d4_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d5" index="21" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d5" name="d5" usage="data" direction="out"/>
+                <hwRef type="port" interface="d5_ap_vld" name="d5_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d6" index="22" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d6" name="d6" usage="data" direction="out"/>
+                <hwRef type="port" interface="d6_ap_vld" name="d6_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="d7" index="23" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="d7" name="d7" usage="data" direction="out"/>
+                <hwRef type="port" interface="d7_ap_vld" name="d7_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="cout" index="24" direction="out" srcType="bool*" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="cout" name="cout" usage="data" direction="out"/>
+                <hwRef type="port" interface="cout_ap_vld" name="cout_ap_vld" usage="control" direction="out"/>
+            </hwRefs>
+        </Arg>
+    </Args>
+    <Interfaces>
+        <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
+            <busParams>
+                <busParam busParamName="ASSOCIATED_RESET">ap_rst</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_clk">CLK</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_clk</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="ap_rst" type="reset" busTypeName="reset" mode="slave">
+            <busParams>
+                <busParam busParamName="POLARITY">ACTIVE_HIGH</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_rst">RST</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_rst</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="ap_ctrl" type="ap_ctrl" busTypeName="acc_handshake" mode="slave">
+            <portMaps>
+                <portMap portMapName="ap_start">start</portMap>
+                <portMap portMapName="ap_done">done</portMap>
+                <portMap portMapName="ap_idle">idle</portMap>
+                <portMap portMapName="ap_ready">ready</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_done</port>
+                <port>ap_idle</port>
+                <port>ap_ready</port>
+                <port>ap_start</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="a0" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a0">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a0</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a0"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="a1" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a1">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a1</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a1"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="a2" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a2">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a2</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a2"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="a3" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a3">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a3</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a3"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="a4" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a4">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a4</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a4"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="a5" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a5">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a5</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a5"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="a6" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a6">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a6</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a6"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="a7" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="a7">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a7</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a7"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b0" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b0">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b0</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b0"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b1" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b1">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b1</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b1"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b2" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b2">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b2</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b2"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b3" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b3">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b3</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b3"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b4" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b4">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b4</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b4"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b5" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b5">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b5</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b5"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b6" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b6">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b6</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b6"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b7" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="b7">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b7</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b7"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d0" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d0">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d0</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d0"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d1" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d1">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d1</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d1"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d2" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d2">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d2</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d2"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d3" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d3">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d3</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d3"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d4" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d4">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d4</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d4"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d5" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d5">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d5</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d5"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d6" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d6">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d6</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d6"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="d7" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="d7">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>d7</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="d7"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="cout" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="cout">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>cout</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="cout"/>
+            </constraints>
+        </Interface>
+    </Interfaces>
+    <ReportHWInterface>
+        <section name="HW Interfaces" level="0">
+            <item name="Other Ports">
+                <table>
+                    <keys size="4">Port, Mode, Direction, Bitwidth</keys>
+                    <column name="a0">ap_none, in, 1</column>
+                    <column name="a1">ap_none, in, 1</column>
+                    <column name="a2">ap_none, in, 1</column>
+                    <column name="a3">ap_none, in, 1</column>
+                    <column name="a4">ap_none, in, 1</column>
+                    <column name="a5">ap_none, in, 1</column>
+                    <column name="a6">ap_none, in, 1</column>
+                    <column name="a7">ap_none, in, 1</column>
+                    <column name="b0">ap_none, in, 1</column>
+                    <column name="b1">ap_none, in, 1</column>
+                    <column name="b2">ap_none, in, 1</column>
+                    <column name="b3">ap_none, in, 1</column>
+                    <column name="b4">ap_none, in, 1</column>
+                    <column name="b5">ap_none, in, 1</column>
+                    <column name="b6">ap_none, in, 1</column>
+                    <column name="b7">ap_none, in, 1</column>
+                    <column name="cout">ap_vld, out, 1</column>
+                    <column name="d0">ap_vld, out, 1</column>
+                    <column name="d1">ap_vld, out, 1</column>
+                    <column name="d2">ap_vld, out, 1</column>
+                    <column name="d3">ap_vld, out, 1</column>
+                    <column name="d4">ap_vld, out, 1</column>
+                    <column name="d5">ap_vld, out, 1</column>
+                    <column name="d6">ap_vld, out, 1</column>
+                    <column name="d7">ap_vld, out, 1</column>
+                </table>
+            </item>
+            <item name="TOP LEVEL CONTROL">
+                <table>
+                    <keys size="3">Interface, Type, Ports</keys>
+                    <column name="ap_clk">clock, ap_clk</column>
+                    <column name="ap_rst">reset, ap_rst</column>
+                    <column name="ap_ctrl">ap_ctrl_hs, ap_done ap_idle ap_ready ap_start</column>
+                </table>
+            </item>
+        </section>
+    </ReportHWInterface>
+    <ReportSWInterface>
+        <section name="SW I/O Information" level="0">
+            <item name="Top Function Arguments">
+                <table>
+                    <keys size="3">Argument, Direction, Datatype</keys>
+                    <column name="a0">in, bool</column>
+                    <column name="a1">in, bool</column>
+                    <column name="a2">in, bool</column>
+                    <column name="a3">in, bool</column>
+                    <column name="a4">in, bool</column>
+                    <column name="a5">in, bool</column>
+                    <column name="a6">in, bool</column>
+                    <column name="a7">in, bool</column>
+                    <column name="b0">in, bool</column>
+                    <column name="b1">in, bool</column>
+                    <column name="b2">in, bool</column>
+                    <column name="b3">in, bool</column>
+                    <column name="b4">in, bool</column>
+                    <column name="b5">in, bool</column>
+                    <column name="b6">in, bool</column>
+                    <column name="b7">in, bool</column>
+                    <column name="d0">out, bool*</column>
+                    <column name="d1">out, bool*</column>
+                    <column name="d2">out, bool*</column>
+                    <column name="d3">out, bool*</column>
+                    <column name="d4">out, bool*</column>
+                    <column name="d5">out, bool*</column>
+                    <column name="d6">out, bool*</column>
+                    <column name="d7">out, bool*</column>
+                    <column name="cout">out, bool*</column>
+                </table>
+            </item>
+            <item name="SW-to-HW Mapping">
+                <table>
+                    <keys size="3">Argument, HW Interface, HW Type</keys>
+                    <column name="a0">a0, port</column>
+                    <column name="a1">a1, port</column>
+                    <column name="a2">a2, port</column>
+                    <column name="a3">a3, port</column>
+                    <column name="a4">a4, port</column>
+                    <column name="a5">a5, port</column>
+                    <column name="a6">a6, port</column>
+                    <column name="a7">a7, port</column>
+                    <column name="b0">b0, port</column>
+                    <column name="b1">b1, port</column>
+                    <column name="b2">b2, port</column>
+                    <column name="b3">b3, port</column>
+                    <column name="b4">b4, port</column>
+                    <column name="b5">b5, port</column>
+                    <column name="b6">b6, port</column>
+                    <column name="b7">b7, port</column>
+                    <column name="d0">d0, port</column>
+                    <column name="d0">d0_ap_vld, port</column>
+                    <column name="d1">d1, port</column>
+                    <column name="d1">d1_ap_vld, port</column>
+                    <column name="d2">d2, port</column>
+                    <column name="d2">d2_ap_vld, port</column>
+                    <column name="d3">d3, port</column>
+                    <column name="d3">d3_ap_vld, port</column>
+                    <column name="d4">d4, port</column>
+                    <column name="d4">d4_ap_vld, port</column>
+                    <column name="d5">d5, port</column>
+                    <column name="d5">d5_ap_vld, port</column>
+                    <column name="d6">d6, port</column>
+                    <column name="d6">d6_ap_vld, port</column>
+                    <column name="d7">d7, port</column>
+                    <column name="d7">d7_ap_vld, port</column>
+                    <column name="cout">cout, port</column>
+                    <column name="cout">cout_ap_vld, port</column>
+                </table>
+            </item>
+        </section>
+    </ReportSWInterface>
+    <ResolutionUrl key="ZZZ">docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
+    <PragmaReport/>
+</profile>

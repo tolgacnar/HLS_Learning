@@ -1,0 +1,126 @@
+
+
+================================================================
+== Synthesis Summary Report of 'traffic_light'
+================================================================
++ General Information: 
+    * Date:           Fri Jul  3 19:33:40 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        Traffic_Light_Example
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35t-cpg236-1
+    
+
+* Performance & Resource Estimates: 
++-----------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+|     Modules     | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |   |          |     |
+|     & Loops     | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP| FF|    LUT   | URAM|
++-----------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+|+ traffic_light  |     -|              -|         -|        1|     -|        no|        0|  0.000|  4.37|     -|   -|  -|  36 (~0%)|    -|
++-----------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* Other Ports
++------+---------+-----------+----------+
+| Port | Mode    | Direction | Bitwidth |
++------+---------+-----------+----------+
+| d    | ap_none | in        | 1        |
+| ew   | ap_none | out       | 1        |
+| l    | ap_none | in        | 1        |
+| ns   | ap_none | out       | 1        |
+| r    | ap_none | in        | 1        |
+| u    | ap_none | in        | 1        |
++------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+--------+
+| Interface | Type         | Ports  |
++-----------+--------------+--------+
+| ap_rst    | reset        | ap_rst |
+| ap_ctrl   | ap_ctrl_none |        |
++-----------+--------------+--------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+----------+
+| Argument | Direction | Datatype |
++----------+-----------+----------+
+| r        | in        | bool     |
+| l        | in        | bool     |
+| u        | in        | bool     |
+| d        | in        | bool     |
+| ew       | out       | bool*    |
+| ns       | out       | bool*    |
++----------+-----------+----------+
+
+* SW-to-HW Mapping
++----------+--------------+---------+
+| Argument | HW Interface | HW Type |
++----------+--------------+---------+
+| r        | r            | port    |
+| l        | l            | port    |
+| u        | u            | port    |
+| d        | d            | port    |
+| ew       | ew           | port    |
+| ns       | ns           | port    |
++----------+--------------+---------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++------------------------+-----+--------+------------+-----+------+---------+
+| Name                   | DSP | Pragma | Variable   | Op  | Impl | Latency |
++------------------------+-----+--------+------------+-----+------+---------+
+| + traffic_light        | 0   |        |            |     |      |         |
+|   ew_rule_1_fu_74_p2   |     |        | ew_rule_1  | and | auto | 0       |
+|   xor_ln10_fu_80_p2    |     |        | xor_ln10   | xor | auto | 0       |
+|   phitmp_i_fu_86_p2    |     |        | phitmp_i   | xor | auto | 0       |
+|   xor_ln10_1_fu_92_p2  |     |        | xor_ln10_1 | xor | auto | 0       |
+|   or_ln10_fu_98_p2     |     |        | or_ln10    | or  | auto | 0       |
+|   ew_rule_2_fu_104_p2  |     |        | ew_rule_2  | and | auto | 0       |
+|   xor_ln15_fu_110_p2   |     |        | xor_ln15   | xor | auto | 0       |
+|   and_ln15_fu_116_p2   |     |        | and_ln15   | and | auto | 0       |
+|   ns_rule_3_fu_122_p2  |     |        | ns_rule_3  | and | auto | 0       |
+|   or_ln20_fu_128_p2    |     |        | or_ln20    | or  | auto | 0       |
+|   xor_ln20_fu_134_p2   |     |        | xor_ln20   | xor | auto | 0       |
+|   xor_ln20_1_fu_140_p2 |     |        | xor_ln20_1 | xor | auto | 0       |
+|   ns_rule_4_fu_146_p2  |     |        | ns_rule_4  | and | auto | 0       |
+|   and_ln25_fu_152_p2   |     |        | and_ln25   | and | auto | 0       |
+|   ew_rule_5_fu_158_p2  |     |        | ew_rule_5  | and | auto | 0       |
+|   or_ln52_fu_164_p2    |     |        | or_ln52    | or  | auto | 0       |
+|   ew                   |     |        | or_ln52_1  | or  | auto | 0       |
+|   ns                   |     |        | or_ln54    | or  | auto | 0       |
++------------------------+-----+--------+------------+-----+------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+-------------------------------+-----------------------------------------+
+| Type      | Options                       | Location                                |
++-----------+-------------------------------+-----------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return | in traffic_light (traffic_light.cpp:38) |
+| INTERFACE | mode=ap_none port=ns          | in traffic_light (traffic_light.cpp:39) |
+| INTERFACE | mode=ap_none port=ew          | in traffic_light (traffic_light.cpp:40) |
+| INTERFACE | mode=ap_none port=d           | in traffic_light (traffic_light.cpp:41) |
+| INTERFACE | mode=ap_none port=u           | in traffic_light (traffic_light.cpp:42) |
+| INTERFACE | mode=ap_none port=l           | in traffic_light (traffic_light.cpp:43) |
+| INTERFACE | mode=ap_none port=r           | in traffic_light (traffic_light.cpp:44) |
++-----------+-------------------------------+-----------------------------------------+
+
+

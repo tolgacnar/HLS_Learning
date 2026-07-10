@@ -1,0 +1,51 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: eightbit_adder.cpp, Line: 14, Column: 5 }
+Function:        _Z14eightbit_adderbbbbbbbbbbbbbbbbPbS_S_S_S_S_S_S_S_
+Args:            
+  - Callee:          'full_adder(bool, bool, bool, bool*, bool*)'
+    DebugLoc:        { File: eightbit_adder.cpp, Line: 2, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'eightbit_adder(bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*)'
+    DebugLoc:        { File: eightbit_adder.cpp, Line: 12, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: eightbit_adder.cpp, Line: 14, Column: 5 }
+Function:        _Z14eightbit_adderbbbbbbbbbbbbbbbbPbS_S_S_S_S_S_S_S_
+Args:            
+  - Callee:          'full_adder(bool, bool, bool, bool*, bool*)'
+    DebugLoc:        { File: eightbit_adder.cpp, Line: 2, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'eightbit_adder(bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*)'
+    DebugLoc:        { File: eightbit_adder.cpp, Line: 12, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_eightbit_adder_ir
+Args:            
+  - Callee:          'eightbit_adder(bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*)'
+    DebugLoc:        { File: eightbit_adder.cpp, Line: 12, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_eightbit_adder_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: eightbit_adder.cpp, Line: 12, Column: 0 }
+Function:        _Z14eightbit_adderbbbbbbbbbbbbbbbbPbS_S_S_S_S_S_S_S_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'full_adder(bool, bool, bool, bool*, bool*)'
+    DebugLoc:        { File: eightbit_adder.cpp, Line: 2, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'eightbit_adder(bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*)'
+    DebugLoc:        { File: eightbit_adder.cpp, Line: 12, Column: 0 }
+  - String:          ''''
+...

@@ -1,0 +1,29 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"-258,-130",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
+#  -string -flagsOSRD
+preplace port port-id_hex_dec -pg 1 -lvl 0 -x -20 -y -20 -defaultsOSRD
+preplace portBus seg -pg 1 -lvl 2 -x 400 -y 0 -defaultsOSRD
+preplace portBus b -pg 1 -lvl 0 -x -20 -y -50 -defaultsOSRD
+preplace portBus a -pg 1 -lvl 0 -x -20 -y -80 -defaultsOSRD
+preplace portBus code -pg 1 -lvl 0 -x -20 -y 10 -defaultsOSRD
+preplace portBus led -pg 1 -lvl 2 -x 400 -y -30 -defaultsOSRD
+preplace portBus select_digit -pg 1 -lvl 0 -x -20 -y 40 -defaultsOSRD
+preplace portBus an -pg 1 -lvl 2 -x 400 -y 30 -defaultsOSRD
+preplace inst simple_calculator_0 -pg 1 -lvl 1 -x 200 -y 10 -defaultsOSRD
+preplace netloc simple_calculator_0_segment_data 1 1 1 380J 0n
+preplace netloc hex_dec_0_1 1 0 1 0J -20n
+preplace netloc b_0_1 1 0 1 10J -50n
+preplace netloc a_0_1 1 0 1 20J -80n
+preplace netloc code_0_1 1 0 1 20J 10n
+preplace netloc simple_calculator_0_leds 1 1 1 380J -30n
+preplace netloc select_digit_0_1 1 0 1 NJ 40
+preplace netloc simple_calculator_0_segment_enable 1 1 1 NJ 30
+levelinfo -pg 1 -20 200 400
+pagesize -pg 1 -db -bbox -sgen -190 -100 600 220
+"
+}
+

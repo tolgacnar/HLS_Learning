@@ -1,0 +1,1096 @@
+{
+  "Top": "eightbit_adder",
+  "RtlTop": "eightbit_adder",
+  "RtlPrefix": "",
+  "RtlSubPrefix": "eightbit_adder_",
+  "SourceLanguage": "cpp",
+  "HostMachineBits": "64",
+  "FunctionProtocol": "ap_ctrl_hs",
+  "ResetStyle": "control",
+  "Target": {
+    "Family": "artix7",
+    "Device": "xc7a35t",
+    "Package": "-cpg236",
+    "Speed": "-1",
+    "Triple": "fpga64-xilinx-none"
+  },
+  "Args": {
+    "a0": {
+      "index": "0",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a0",
+          "name": "a0",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "a1": {
+      "index": "1",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a1",
+          "name": "a1",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "a2": {
+      "index": "2",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a2",
+          "name": "a2",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "a3": {
+      "index": "3",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a3",
+          "name": "a3",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "a4": {
+      "index": "4",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a4",
+          "name": "a4",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "a5": {
+      "index": "5",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a5",
+          "name": "a5",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "a6": {
+      "index": "6",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a6",
+          "name": "a6",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "a7": {
+      "index": "7",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "a7",
+          "name": "a7",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b0": {
+      "index": "8",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b0",
+          "name": "b0",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b1": {
+      "index": "9",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b1",
+          "name": "b1",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b2": {
+      "index": "10",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b2",
+          "name": "b2",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b3": {
+      "index": "11",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b3",
+          "name": "b3",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b4": {
+      "index": "12",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b4",
+          "name": "b4",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b5": {
+      "index": "13",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b5",
+          "name": "b5",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b6": {
+      "index": "14",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b6",
+          "name": "b6",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "b7": {
+      "index": "15",
+      "direction": "in",
+      "srcType": "bool",
+      "srcSize": "1",
+      "hwRefs": [{
+          "type": "port",
+          "interface": "b7",
+          "name": "b7",
+          "usage": "data",
+          "direction": "in"
+        }]
+    },
+    "d0": {
+      "index": "16",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d0",
+          "name": "d0",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d0_ap_vld",
+          "name": "d0_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "d1": {
+      "index": "17",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d1",
+          "name": "d1",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d1_ap_vld",
+          "name": "d1_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "d2": {
+      "index": "18",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d2",
+          "name": "d2",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d2_ap_vld",
+          "name": "d2_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "d3": {
+      "index": "19",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d3",
+          "name": "d3",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d3_ap_vld",
+          "name": "d3_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "d4": {
+      "index": "20",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d4",
+          "name": "d4",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d4_ap_vld",
+          "name": "d4_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "d5": {
+      "index": "21",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d5",
+          "name": "d5",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d5_ap_vld",
+          "name": "d5_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "d6": {
+      "index": "22",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d6",
+          "name": "d6",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d6_ap_vld",
+          "name": "d6_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "d7": {
+      "index": "23",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "d7",
+          "name": "d7",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "d7_ap_vld",
+          "name": "d7_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    },
+    "cout": {
+      "index": "24",
+      "direction": "out",
+      "srcType": "bool*",
+      "srcSize": "1",
+      "hwRefs": [
+        {
+          "type": "port",
+          "interface": "cout",
+          "name": "cout",
+          "usage": "data",
+          "direction": "out"
+        },
+        {
+          "type": "port",
+          "interface": "cout_ap_vld",
+          "name": "cout_ap_vld",
+          "usage": "control",
+          "direction": "out"
+        }
+      ]
+    }
+  },
+  "HlsSolution": {
+    "FlowTarget": "vivado",
+    "ConfigTcl": ["config_export -format=ip_catalog"],
+    "ProfileOption": "0",
+    "ProfileType": "none",
+    "KernelName": "eightbit_adder"
+  },
+  "ClockInfo": {
+    "ClockName": "ap_clk",
+    "ClockPeriod": "10",
+    "Uncertainty": "2.7",
+    "IsCombinational": "0",
+    "II": "2",
+    "Latency": "1"
+  },
+  "Xdc": {"OocClocks": ["create_clock -name ap_clk -period 10.000 [get_ports ap_clk]"]},
+  "Ipx": {
+    "Vendor": "xilinx.com",
+    "Library": "hls",
+    "Name": "eightbit_adder",
+    "Version": "1.0",
+    "DisplayName": "Eightbit_adder",
+    "Revision": "2114683472",
+    "Description": "An IP generated by Vitis HLS",
+    "Taxonomy": "\/VITIS_HLS_IP",
+    "AutoFamilySupport": "",
+    "ZipFile": "xilinx_com_hls_eightbit_adder_1_0.zip"
+  },
+  "Files": {
+    "CSource": ["..\/..\/eightbit_adder.cpp"],
+    "Vhdl": ["impl\/vhdl\/eightbit_adder.vhd"],
+    "Verilog": ["impl\/verilog\/eightbit_adder.v"],
+    "IpMisc": ["impl\/misc\/logo.png"],
+    "CsynthXml": "syn\/report\/csynth.xml",
+    "DebugDir": ".debug",
+    "KernelXml": ".autopilot\/db\/kernel.internal.xml",
+    "Xo": "",
+    "XoHlsDir": "",
+    "ProtoInst": [".debug\/eightbit_adder.protoinst"]
+  },
+  "SubcoreInfo": {
+    "HasXpmMemory": false,
+    "HasClockedDsp": false,
+    "Ip": [
+      
+    ]
+  },
+  "Interfaces": {
+    "ap_clk": {
+      "type": "clock",
+      "busTypeName": "clock",
+      "mode": "slave",
+      "busParams": {"ASSOCIATED_RESET": "ap_rst"},
+      "portMap": {"ap_clk": "CLK"},
+      "ports": ["ap_clk"]
+    },
+    "ap_rst": {
+      "type": "reset",
+      "busTypeName": "reset",
+      "mode": "slave",
+      "busParams": {"POLARITY": "ACTIVE_HIGH"},
+      "portMap": {"ap_rst": "RST"},
+      "ports": ["ap_rst"]
+    },
+    "ap_ctrl": {
+      "type": "ap_ctrl",
+      "busTypeName": "acc_handshake",
+      "mode": "slave",
+      "portMap": {
+        "ap_start": "start",
+        "ap_done": "done",
+        "ap_idle": "idle",
+        "ap_ready": "ready"
+      },
+      "ports": [
+        "ap_done",
+        "ap_idle",
+        "ap_ready",
+        "ap_start"
+      ]
+    },
+    "a0": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a0": "DATA"},
+      "ports": ["a0"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a0"
+        }]
+    },
+    "a1": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a1": "DATA"},
+      "ports": ["a1"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a1"
+        }]
+    },
+    "a2": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a2": "DATA"},
+      "ports": ["a2"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a2"
+        }]
+    },
+    "a3": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a3": "DATA"},
+      "ports": ["a3"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a3"
+        }]
+    },
+    "a4": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a4": "DATA"},
+      "ports": ["a4"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a4"
+        }]
+    },
+    "a5": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a5": "DATA"},
+      "ports": ["a5"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a5"
+        }]
+    },
+    "a6": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a6": "DATA"},
+      "ports": ["a6"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a6"
+        }]
+    },
+    "a7": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"a7": "DATA"},
+      "ports": ["a7"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "a7"
+        }]
+    },
+    "b0": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b0": "DATA"},
+      "ports": ["b0"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b0"
+        }]
+    },
+    "b1": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b1": "DATA"},
+      "ports": ["b1"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b1"
+        }]
+    },
+    "b2": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b2": "DATA"},
+      "ports": ["b2"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b2"
+        }]
+    },
+    "b3": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b3": "DATA"},
+      "ports": ["b3"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b3"
+        }]
+    },
+    "b4": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b4": "DATA"},
+      "ports": ["b4"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b4"
+        }]
+    },
+    "b5": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b5": "DATA"},
+      "ports": ["b5"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b5"
+        }]
+    },
+    "b6": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b6": "DATA"},
+      "ports": ["b6"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b6"
+        }]
+    },
+    "b7": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_none",
+      "mode": "slave",
+      "dataWidth": "1",
+      "portMap": {"b7": "DATA"},
+      "ports": ["b7"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "b7"
+        }]
+    },
+    "d0": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d0": "DATA"},
+      "ports": ["d0"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d0"
+        }]
+    },
+    "d1": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d1": "DATA"},
+      "ports": ["d1"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d1"
+        }]
+    },
+    "d2": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d2": "DATA"},
+      "ports": ["d2"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d2"
+        }]
+    },
+    "d3": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d3": "DATA"},
+      "ports": ["d3"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d3"
+        }]
+    },
+    "d4": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d4": "DATA"},
+      "ports": ["d4"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d4"
+        }]
+    },
+    "d5": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d5": "DATA"},
+      "ports": ["d5"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d5"
+        }]
+    },
+    "d6": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d6": "DATA"},
+      "ports": ["d6"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d6"
+        }]
+    },
+    "d7": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"d7": "DATA"},
+      "ports": ["d7"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "d7"
+        }]
+    },
+    "cout": {
+      "type": "data",
+      "busTypeName": "data",
+      "protocol": "ap_vld",
+      "mode": "master",
+      "dataWidth": "1",
+      "portMap": {"cout": "DATA"},
+      "ports": ["cout"],
+      "constraints": [{
+          "constraint_type": "pragma interface",
+          "mode": "ap_none",
+          "register_option": "0",
+          "argName": "cout"
+        }]
+    }
+  },
+  "RtlPorts": {
+    "ap_clk": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_rst": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_start": {
+      "dir": "in",
+      "width": "1"
+    },
+    "ap_done": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ap_idle": {
+      "dir": "out",
+      "width": "1"
+    },
+    "ap_ready": {
+      "dir": "out",
+      "width": "1"
+    },
+    "a0": {
+      "dir": "in",
+      "width": "1"
+    },
+    "a1": {
+      "dir": "in",
+      "width": "1"
+    },
+    "a2": {
+      "dir": "in",
+      "width": "1"
+    },
+    "a3": {
+      "dir": "in",
+      "width": "1"
+    },
+    "a4": {
+      "dir": "in",
+      "width": "1"
+    },
+    "a5": {
+      "dir": "in",
+      "width": "1"
+    },
+    "a6": {
+      "dir": "in",
+      "width": "1"
+    },
+    "a7": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b0": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b1": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b2": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b3": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b4": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b5": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b6": {
+      "dir": "in",
+      "width": "1"
+    },
+    "b7": {
+      "dir": "in",
+      "width": "1"
+    },
+    "d0": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d0_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d1": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d1_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d2": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d2_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d3": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d3_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d4": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d4_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d5": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d5_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d6": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d6_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d7": {
+      "dir": "out",
+      "width": "1"
+    },
+    "d7_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    },
+    "cout": {
+      "dir": "out",
+      "width": "1"
+    },
+    "cout_ap_vld": {
+      "dir": "out",
+      "width": "1"
+    }
+  },
+  "ModuleInfo": {
+    "Hierarchy": {
+      "ModuleName": "eightbit_adder",
+      "BindInstances": "c0_fu_229_p2 d0 xor_ln4_fu_242_p2 and_ln4_1_fu_248_p2 and_ln4_2_fu_254_p2 d1 c1_fu_267_p2 xor_ln4_1_fu_273_p2 and_ln4_3_fu_279_p2 and_ln4_4_fu_284_p2 d2 c2_fu_297_p2 xor_ln4_2_fu_302_p2 and_ln4_5_fu_308_p2 and_ln4_6_fu_314_p2 d3 c3_fu_327_p2 xor_ln4_3_fu_333_p2 and_ln4_7_fu_339_p2 and_ln4_8_fu_345_p2 d4 c4_fu_358_p2 xor_ln4_4_fu_364_p2 and_ln4_9_fu_370_p2 and_ln4_10_fu_376_p2 d5 c5_fu_389_p2 xor_ln4_5_fu_395_p2 and_ln4_11_fu_401_p2 and_ln4_12_fu_407_p2 d6 c6_fu_420_p2 xor_ln4_6_fu_426_p2 and_ln4_13_fu_432_p2 and_ln4_14_fu_438_p2 d7 cout"
+    },
+    "Info": {"eightbit_adder": {
+        "FunctionProtocol": "ap_ctrl_hs",
+        "isTaskLevelControl": "0",
+        "isPipelined": "0",
+        "isCombinational": "0",
+        "isOneStateSeq": "0"
+      }},
+    "Metrics": {"eightbit_adder": {
+        "Latency": {
+          "LatencyBest": "1",
+          "LatencyAvg": "1",
+          "LatencyWorst": "1",
+          "PipelineII": "2",
+          "PipelineDepth": "",
+          "PipelineType": "no"
+        },
+        "Timing": {
+          "Target": "10.00",
+          "Uncertainty": "2.70",
+          "Estimate": "6.846"
+        },
+        "Area": {
+          "FF": "3",
+          "AVAIL_FF": "41600",
+          "UTIL_FF": "~0",
+          "LUT": "87",
+          "AVAIL_LUT": "20800",
+          "UTIL_LUT": "~0",
+          "BRAM_18K": "0",
+          "AVAIL_BRAM": "100",
+          "UTIL_BRAM": "0",
+          "DSP": "0",
+          "AVAIL_DSP": "90",
+          "UTIL_DSP": "0",
+          "URAM": "0",
+          "AVAIL_URAM": "0",
+          "UTIL_URAM": "0"
+        }
+      }}
+  },
+  "GenerateBdFiles": "0",
+  "GenData": {
+    "DataVersion": "0.2",
+    "Time": "2026-07-05 14:32:32 +0300",
+    "ToolName": "vitis_hls",
+    "ToolVersion": "2025.2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "0": {
+    "basicblocks": 13,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "single_digit_seven_segment.cpp",
+    "fileloc": 3,
+    "instructions": 34,
+    "memory_accesses": 0,
+    "name": "single_digit_seven_segment",
+    "stores": {
+      "T": 12
+    },
+    "total_instructions": 34
+  }
+}

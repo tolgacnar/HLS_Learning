@@ -1,0 +1,3 @@
+relativeroot=C:/Users/tolga/HLS_Learning/simple_calculator-vhls
+original_argv=--mode hls --package --config C:\Users\tolga\HLS_Learning\simple_calculator-vhls\hls_config.cfg --work_dir simple_calculator-vhls 
+

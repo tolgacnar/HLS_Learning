@@ -1,0 +1,17 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "home_alarm_system.cpp",
+    "fileloc": 5,
+    "instructions": 10,
+    "memory_accesses": 0,
+    "name": "home_alarm_system",
+    "stores": {
+      "T": 3
+    },
+    "total_instructions": 10
+  }
+}

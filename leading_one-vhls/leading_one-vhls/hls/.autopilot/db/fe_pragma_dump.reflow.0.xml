@@ -1,0 +1,12 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<9, false>::operator bool() const" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<5>::ap_int(int)" off="0" region="0" recursive="0"/>
+<pragma file="../leading_one-files/leading_one.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="leading_one" mode="ap_ctrl_none" name="ap_ctrl_none"/>
+<pragma file="../leading_one-files/leading_one.cpp" line="25" pragmaType="interface" parentfunction="leading_one" mode="ap_none" port="a" name="" register="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<5, true>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="C:/AMDDesignTools/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="522" pragmaType="inline" parentfunction="_ZN8ssdm_intILi5ELb1EEC2EDB5_" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<9, false>::operator[](int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_bit_ref<9, false>::ap_bit_ref(ap_int_base<9, false>*, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="bool operator==<9, false>(ap_bit_ref<9, false> const&, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+</pragmas>

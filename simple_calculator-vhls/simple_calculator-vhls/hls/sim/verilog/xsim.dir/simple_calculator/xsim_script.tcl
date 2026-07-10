@@ -1,0 +1,1 @@
+xsim {simple_calculator} -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=simple_calculator_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -autoloadwcfg -tclbatch {simple_calculator.tcl}

@@ -1,0 +1,51 @@
+{
+  "0": {
+    "basicblocks": 25,
+    "calls": "2 2 2 1 1 1",
+    "control_depth": 0,
+    "def_use_depth": 6,
+    "file": "simple_calculator.cpp",
+    "fileloc": 220,
+    "instructions": 209,
+    "loads": {
+      "L": 11
+    },
+    "memory_accesses": 0,
+    "name": "simple_calculator",
+    "stores": {
+      "L": 24,
+      "T": 10
+    },
+    "total_instructions": 437
+  },
+  "1": {
+    "basicblocks": 19,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "simple_calculator.cpp",
+    "fileloc": 49,
+    "instructions": 71,
+    "memory_accesses": 0,
+    "name": "seven_segment_digit_code",
+    "stores": {
+      "L": 17
+    },
+    "total_instructions": 71
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "simple_calculator.cpp",
+    "fileloc": 163,
+    "instructions": 5,
+    "memory_accesses": 0,
+    "name": "div10",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 5
+  }
+}

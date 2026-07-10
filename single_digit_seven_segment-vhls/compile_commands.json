@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\single_digit_seven_segment-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=single_digit_seven_segment",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\single_digit_seven_segment-vhls\\single_digit_seven_segment.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\single_digit_seven_segment-vhls\\single_digit_seven_segment.cpp"
+  },
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\single_digit_seven_segment-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\include",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\single_digit_seven_segment-vhls\\single_digit_seven_segment-tb.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\single_digit_seven_segment-vhls\\single_digit_seven_segment-tb.cpp"
+  }
+]

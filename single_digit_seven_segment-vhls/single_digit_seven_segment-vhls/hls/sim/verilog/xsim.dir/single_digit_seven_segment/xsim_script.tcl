@@ -1,0 +1,1 @@
+xsim {single_digit_seven_segment} -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=single_digit_seven_segment_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -autoloadwcfg -tclbatch {single_digit_seven_segment.tcl}

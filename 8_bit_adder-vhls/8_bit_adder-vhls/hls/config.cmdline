@@ -1,0 +1,3 @@
+relativeroot=C:/Users/tolga/HLS_Learning/8_bit_adder-vhls
+original_argv=-c --mode hls --config C:\Users\tolga\HLS_Learning\8_bit_adder-vhls\hls_config.cfg --work_dir 8_bit_adder-vhls 
+

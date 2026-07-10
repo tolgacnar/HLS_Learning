@@ -1,0 +1,77 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "1 4 5 3 2",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "traffic_light.cpp",
+    "fileloc": 36,
+    "instructions": 17,
+    "memory_accesses": 0,
+    "name": "traffic_light",
+    "stores": {
+      "T": 2
+    },
+    "total_instructions": 49
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "traffic_light.cpp",
+    "fileloc": 3,
+    "instructions": 2,
+    "memory_accesses": 0,
+    "name": "rule_1",
+    "total_instructions": 2
+  },
+  "2": {
+    "basicblocks": 3,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "traffic_light.cpp",
+    "fileloc": 23,
+    "instructions": 7,
+    "memory_accesses": 0,
+    "name": "rule_5",
+    "total_instructions": 7
+  },
+  "3": {
+    "basicblocks": 3,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "traffic_light.cpp",
+    "fileloc": 18,
+    "instructions": 9,
+    "memory_accesses": 0,
+    "name": "rule_4",
+    "total_instructions": 9
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 4,
+    "file": "traffic_light.cpp",
+    "fileloc": 8,
+    "instructions": 8,
+    "memory_accesses": 0,
+    "name": "rule_2",
+    "total_instructions": 8
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "traffic_light.cpp",
+    "fileloc": 13,
+    "instructions": 6,
+    "memory_accesses": 0,
+    "name": "rule_3",
+    "total_instructions": 6
+  }
+}

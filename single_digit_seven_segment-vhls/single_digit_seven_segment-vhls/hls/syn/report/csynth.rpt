@@ -1,0 +1,91 @@
+
+
+================================================================
+== Synthesis Summary Report of 'single_digit_seven_segment'
+================================================================
++ General Information: 
+    * Date:           Sun Jul  5 18:11:23 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        single_digit_seven_segment-vhls
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35t-cpg236-1
+    
+
+* Performance & Resource Estimates: 
++------------------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+|            Modules           | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |   |          |     |
+|            & Loops           | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP| FF|    LUT   | URAM|
++------------------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+|+ single_digit_seven_segment  |     -|              -|         -|        1|     -|        no|        0|  0.000|  5.18|     -|   -|  -|  49 (~0%)|    -|
++------------------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* Other Ports
++--------------+---------+-----------+----------+
+| Port         | Mode    | Direction | Bitwidth |
++--------------+---------+-----------+----------+
+| anods        | ap_none | out       | 4        |
+| code7segment | ap_none | out       | 8        |
+| digit        | ap_none | in        | 8        |
++--------------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+--------+
+| Interface | Type         | Ports  |
++-----------+--------------+--------+
+| ap_rst    | reset        | ap_rst |
+| ap_ctrl   | ap_ctrl_none |        |
++-----------+--------------+--------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++--------------+-----------+-------------+
+| Argument     | Direction | Datatype    |
++--------------+-----------+-------------+
+| digit        | in        | ap_uint<8>  |
+| code7segment | out       | ap_uint<8>* |
+| anods        | out       | ap_uint<4>* |
++--------------+-----------+-------------+
+
+* SW-to-HW Mapping
++--------------+--------------+---------+
+| Argument     | HW Interface | HW Type |
++--------------+--------------+---------+
+| digit        | digit        | port    |
+| code7segment | code7segment | port    |
+| anods        | anods        | port    |
++--------------+--------------+---------+
+
+
+================================================================
+== Bind Op Report
+================================================================
+  No bind op info in design
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+--------------------------------+------------------------------------------------------------------+
+| Type      | Options                        | Location                                                         |
++-----------+--------------------------------+------------------------------------------------------------------+
+| INTERFACE | mode=ap_none port=anods        | in single_digit_seven_segment (single_digit_seven_segment.cpp:5) |
+| INTERFACE | mode=ap_none port=code7segment | in single_digit_seven_segment (single_digit_seven_segment.cpp:6) |
+| INTERFACE | mode=ap_none port=digit        | in single_digit_seven_segment (single_digit_seven_segment.cpp:7) |
+| INTERFACE | mode=ap_ctrl_none port=return  | in single_digit_seven_segment (single_digit_seven_segment.cpp:8) |
++-----------+--------------------------------+------------------------------------------------------------------+
+
+

@@ -1,0 +1,8 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="directive:1:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="eightbit_adder" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=eightbit_adder" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="eightbit_adder.cpp:12:0" msg_body="Inlining function 'full_adder(bool, bool, bool, bool*, bool*)' into 'eightbit_adder(bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*)'">
+        <args Callee="full_adder(bool, bool, bool, bool*, bool*)" Callee-DebugLoc="File eightbit_adder.cpp Line 2 Column 0" Caller="eightbit_adder(bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*, bool*)" Caller-DebugLoc="File eightbit_adder.cpp Line 12 Column 0"/>
+    </msg>
+</xilinx:hls_fe_msgs>

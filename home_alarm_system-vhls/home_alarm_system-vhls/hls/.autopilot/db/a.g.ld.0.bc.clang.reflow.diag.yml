@@ -1,0 +1,82 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Users/tolga/HLS_Learning/home_alarm_system-vhls/home_alarm_system-vhls/hls/.autopilot/db\security_breach.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_security_breach.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init
+    DebugLoc:        { File: 'C:/Users/tolga/HLS_Learning/home_alarm_system-vhls/home_alarm_system-vhls/hls/.autopilot/db\security_breach.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_security_breach.pp.0.cpp
+    DebugLoc:        { File: 'C:/Users/tolga/HLS_Learning/home_alarm_system-vhls/home_alarm_system-vhls/hls/.autopilot/db\security_breach.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Users/tolga/HLS_Learning/home_alarm_system-vhls/home_alarm_system-vhls/hls/.autopilot/db\home_alarm_system.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_home_alarm_system.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.2
+    DebugLoc:        { File: 'C:/Users/tolga/HLS_Learning/home_alarm_system-vhls/home_alarm_system-vhls/hls/.autopilot/db\home_alarm_system.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_home_alarm_system.pp.0.cpp
+    DebugLoc:        { File: 'C:/Users/tolga/HLS_Learning/home_alarm_system-vhls/home_alarm_system-vhls/hls/.autopilot/db\home_alarm_system.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: security_breach.cpp, Line: 74, Column: 13 }
+Function:        _Z15security_breach7ap_uintILi3EES_ILi2EES_ILi5EERS_ILi8EERS_ILi4EE
+Args:            
+  - Callee:          'display_motion(ap_uint<2>, ap_uint<5>, ap_uint<8>&, ap_uint<4>&)'
+    DebugLoc:        { File: security_breach.cpp, Line: 38, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'security_breach(ap_uint<3>, ap_uint<2>, ap_uint<5>, ap_uint<8>&, ap_uint<4>&)'
+    DebugLoc:        { File: security_breach.cpp, Line: 61, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: security_breach.cpp, Line: 70, Column: 12 }
+Function:        _Z15security_breach7ap_uintILi3EES_ILi2EES_ILi5EERS_ILi8EERS_ILi4EE
+Args:            
+  - Callee:          'display_window(ap_uint<3>, ap_uint<5>, ap_uint<8>&, ap_uint<4>&)'
+    DebugLoc:        { File: security_breach.cpp, Line: 9, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'security_breach(ap_uint<3>, ap_uint<2>, ap_uint<5>, ap_uint<8>&, ap_uint<4>&)'
+    DebugLoc:        { File: security_breach.cpp, Line: 61, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: home_alarm_system.cpp, Line: 27, Column: 13 }
+Function:        _Z17home_alarm_system7ap_uintILi16EES_ILi5EERS0_RS_ILi8EERS_ILi4EE
+Args:            
+  - Callee:          'security_breach(ap_uint<3>, ap_uint<2>, ap_uint<5>, ap_uint<8>&, ap_uint<4>&)'
+    DebugLoc:        { File: security_breach.cpp, Line: 61, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'home_alarm_system(ap_uint<16>, ap_uint<5>, ap_uint<16>&, ap_uint<8>&, ap_uint<4>&)'
+    DebugLoc:        { File: home_alarm_system.cpp, Line: 11, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_home_alarm_system_ir
+Args:            
+  - Callee:          'home_alarm_system(ap_uint<16>, ap_uint<5>, ap_uint<16>&, ap_uint<8>&, ap_uint<4>&)'
+    DebugLoc:        { File: home_alarm_system.cpp, Line: 11, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_home_alarm_system_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

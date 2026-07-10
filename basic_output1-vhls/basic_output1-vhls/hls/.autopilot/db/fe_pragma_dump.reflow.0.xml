@@ -1,0 +1,4 @@
+<pragmas>
+<pragma file="basic_output1.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="basic_output1" mode="ap_ctrl_none" name="ap_ctrl_none"/>
+<pragma file="basic_output1.cpp" line="2" pragmaType="interface" parentfunction="basic_output1" mode="ap_none" port="o" name="" register="0"/>
+</pragmas>

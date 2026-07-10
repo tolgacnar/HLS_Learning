@@ -1,0 +1,103 @@
+
+
+================================================================
+== Synthesis Summary Report of 'simple_combinational_circuit'
+================================================================
++ General Information: 
+    * Date:           Fri Jul  3 18:35:07 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        simple_combinational_circuit-vhls
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35t-cpg236-1
+    
+
+* Performance & Resource Estimates: 
++--------------------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+---------+-----+
+|             Modules            | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |   |         |     |
+|             & Loops            | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP| FF|   LUT   | URAM|
++--------------------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+---------+-----+
+|+ simple_combinational_circuit  |     -|              -|         -|        1|     -|        no|        0|  0.000|  6.32|     -|   -|  -|  6 (~0%)|    -|
++--------------------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+---------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* Other Ports
++------+---------+-----------+----------+
+| Port | Mode    | Direction | Bitwidth |
++------+---------+-----------+----------+
+| a    | ap_none | in        | 1        |
+| b    | ap_none | in        | 1        |
+| c    | ap_none | in        | 1        |
+| d    | ap_none | out       | 1        |
++------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+--------+
+| Interface | Type         | Ports  |
++-----------+--------------+--------+
+| ap_rst    | reset        | ap_rst |
+| ap_ctrl   | ap_ctrl_none |        |
++-----------+--------------+--------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+----------+
+| Argument | Direction | Datatype |
++----------+-----------+----------+
+| a        | in        | bool     |
+| b        | in        | bool     |
+| c        | in        | bool     |
+| d        | out       | bool*    |
++----------+-----------+----------+
+
+* SW-to-HW Mapping
++----------+--------------+---------+
+| Argument | HW Interface | HW Type |
++----------+--------------+---------+
+| a        | a            | port    |
+| b        | b            | port    |
+| c        | c            | port    |
+| d        | d            | port    |
++----------+--------------+---------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++--------------------------------+-----+--------+----------+-----+------+---------+
+| Name                           | DSP | Pragma | Variable | Op  | Impl | Latency |
++--------------------------------+-----+--------+----------+-----+------+---------+
+| + simple_combinational_circuit | 0   |        |          |     |      |         |
+|   and_ln11_fu_57_p2            |     |        | and_ln11 | and | auto | 0       |
+|   xor_ln11_fu_63_p2            |     |        | xor_ln11 | xor | auto | 0       |
+|   d                            |     |        | or_ln11  | or  | auto | 0       |
++--------------------------------+-----+--------+----------+-----+------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+-------------------------------+----------------------------------------------------------------------+
+| Type      | Options                       | Location                                                             |
++-----------+-------------------------------+----------------------------------------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return | in simple_combinational_circuit (simple_combinational_circuit.cpp:3) |
+| INTERFACE | mode=ap_none port=a           | in simple_combinational_circuit (simple_combinational_circuit.cpp:4) |
+| INTERFACE | mode=ap_none port=b           | in simple_combinational_circuit (simple_combinational_circuit.cpp:5) |
+| INTERFACE | mode=ap_none port=c           | in simple_combinational_circuit (simple_combinational_circuit.cpp:6) |
+| INTERFACE | mode=ap_none port=d           | in simple_combinational_circuit (simple_combinational_circuit.cpp:7) |
++-----------+-------------------------------+----------------------------------------------------------------------+
+
+

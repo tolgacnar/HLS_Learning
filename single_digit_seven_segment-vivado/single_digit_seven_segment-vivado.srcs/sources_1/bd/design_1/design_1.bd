@@ -1,0 +1,85 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xD9537148D9537148",
+      "device": "xc7a35tcpg236-1",
+      "gen_directory": "../../../../single_digit_seven_segment-vivado.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "single_digit_seven_s_0": ""
+    },
+    "ports": {
+      "code7segment": {
+        "type": "data",
+        "direction": "O",
+        "left": "7",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "digit": {
+        "type": "data",
+        "direction": "I",
+        "left": "7",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "anods": {
+        "type": "data",
+        "direction": "O",
+        "left": "3",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "single_digit_seven_s_0": {
+        "vlnv": "xilinx.com:hls:single_digit_seven_segment:1.0",
+        "ip_revision": "2114683698",
+        "xci_name": "design_1_single_digit_seven_s_0_0",
+        "xci_path": "ip\\design_1_single_digit_seven_s_0_0\\design_1_single_digit_seven_s_0_0.xci",
+        "inst_hier_path": "single_digit_seven_s_0",
+        "has_run_ip_tcl": "true"
+      }
+    },
+    "nets": {
+      "digit_0_1": {
+        "ports": [
+          "digit",
+          "single_digit_seven_s_0/digit"
+        ]
+      },
+      "single_digit_seven_s_0_anods": {
+        "ports": [
+          "single_digit_seven_s_0/anods",
+          "anods"
+        ]
+      },
+      "single_digit_seven_s_0_code7segment": {
+        "ports": [
+          "single_digit_seven_s_0/code7segment",
+          "code7segment"
+        ]
+      }
+    }
+  }
+}

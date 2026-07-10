@@ -1,0 +1,173 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xDC903C21DC903C21",
+      "device": "xc7a35tcpg236-1",
+      "gen_directory": "../../../../simple_calculator-vivado.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "simple_calculator_0": ""
+    },
+    "ports": {
+      "seg": {
+        "type": "data",
+        "direction": "O",
+        "left": "7",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "hex_dec": {
+        "type": "data",
+        "direction": "I",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "b": {
+        "type": "data",
+        "direction": "I",
+        "left": "4",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "a": {
+        "type": "data",
+        "direction": "I",
+        "left": "4",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "code": {
+        "type": "data",
+        "direction": "I",
+        "left": "3",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "led": {
+        "type": "data",
+        "direction": "O",
+        "left": "15",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "select_digit": {
+        "type": "data",
+        "direction": "I",
+        "left": "3",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "an": {
+        "type": "data",
+        "direction": "O",
+        "left": "3",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "simple_calculator_0": {
+        "vlnv": "xilinx.com:hls:simple_calculator:1.0",
+        "ip_revision": "2114689488",
+        "xci_name": "design_1_simple_calculator_0_0",
+        "xci_path": "ip\\design_1_simple_calculator_0_0\\design_1_simple_calculator_0_0.xci",
+        "inst_hier_path": "simple_calculator_0",
+        "has_run_ip_tcl": "true"
+      }
+    },
+    "nets": {
+      "a_0_1": {
+        "ports": [
+          "a",
+          "simple_calculator_0/a"
+        ]
+      },
+      "b_0_1": {
+        "ports": [
+          "b",
+          "simple_calculator_0/b"
+        ]
+      },
+      "code_0_1": {
+        "ports": [
+          "code",
+          "simple_calculator_0/code"
+        ]
+      },
+      "hex_dec_0_1": {
+        "ports": [
+          "hex_dec",
+          "simple_calculator_0/hex_dec"
+        ]
+      },
+      "select_digit_0_1": {
+        "ports": [
+          "select_digit",
+          "simple_calculator_0/select_digit"
+        ]
+      },
+      "simple_calculator_0_leds": {
+        "ports": [
+          "simple_calculator_0/leds",
+          "led"
+        ]
+      },
+      "simple_calculator_0_segment_data": {
+        "ports": [
+          "simple_calculator_0/segment_data",
+          "seg"
+        ]
+      },
+      "simple_calculator_0_segment_enable": {
+        "ports": [
+          "simple_calculator_0/segment_enable",
+          "an"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# 2026-07-05T13:33:15.017852200
+import vitis
+
+client = vitis.create_client()
+client.set_workspace(path="HLS_Learning")
+
+comp = client.get_component(name="8_bit_adder-vhls")
+comp.run(operation="SYNTHESIS")
+

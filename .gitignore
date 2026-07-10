@@ -1,0 +1,73 @@
+# === Vivado / Vitis HLS uretilen dosyalar ===
+
+# Loglar ve jurnaller
+*.log
+*.jou
+*.debug.log
+logs/
+_ide/logs/
+_ide/.wsdata
+
+# Derleme / sentez ara ciktilar
+*.o
+*.d
+*.bc
+*.ll
+*.obj
+build/
+export/
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+
+# Vivado checkpoint / dalga / bitstream (buyuk ikililer)
+*.dcp
+*.wdb
+*.bit
+*.pdi
+*.bin
+*.rpx
+*.pb
+*.pb3
+*.sdb
+*.psdb
+*.adb
+*.bda
+*.vdi
+*.vds
+*.wdf
+*.xdbg
+
+# HLS kosum ozet/ara dosyalari
+*.autosim_exit
+*.autosim-clang-tidy
+*.hlscompile_summary
+*.hlsrun_csim_summary
+*.hlsrun_cosim_summary
+*.hlsrun_package_summary
+*.crvsdump
+*.protoinst
+*.covinfo
+
+# Gecici / kilit / exe
+*.lock
+*.tmp
+*.exe
+.vitisWorkspace.json
+vivado*.backup*
+
+# === Tutulanlar: ===
+# *.cpp *.h *.tcl *.v *.sv *.vhd *.vhdl *.xdc *.wcfg *.xpr *.prj
+# testbench'ler, .rpt raporlari, README'ler, .png semalar
+
+# HLS ic veritabani ve on-derleme
+.autopilot/
+.analysis/
+.debug/
+**/proj/
+*.autopilot
+

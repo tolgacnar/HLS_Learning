@@ -1,0 +1,12 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_simple_combinational_circuit_ir
+Args:            
+  - Callee:          'simple_combinational_circuit(bool, bool, bool, bool*)'
+    DebugLoc:        { File: simple_combinational_circuit.cpp, Line: 2, 
+                       Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_simple_combinational_circuit_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

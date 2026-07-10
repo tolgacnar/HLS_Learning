@@ -1,0 +1,9 @@
+{
+  "name": "8_bit_adder-vhls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": ["..\/hls_config.cfg"],
+    "work_dir": "."
+  }
+}

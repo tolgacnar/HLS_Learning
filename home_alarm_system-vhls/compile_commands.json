@@ -1,0 +1,40 @@
+[
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=home_alarm_system",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls\\security_breach.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls\\security_breach.cpp"
+  },
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=home_alarm_system",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls\\home_alarm_system.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls\\home_alarm_system.cpp"
+  },
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\include",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls\\home_alarm_system-tb.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\home_alarm_system-vhls\\home_alarm_system-tb.cpp"
+  }
+]

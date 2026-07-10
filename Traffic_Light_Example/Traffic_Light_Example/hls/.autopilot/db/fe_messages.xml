@@ -1,0 +1,47 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="" msg_id="207-6591" msg_severity="WARNING" msg_loc="traffic_light.cpp:3:32" msg_body="unused parameter 'u'">
+        <args ClangWarningOption="unused-parameter"/>
+    </msg>
+    <msg msg_groups="" msg_id="207-6591" msg_severity="WARNING" msg_loc="traffic_light.cpp:3:40" msg_body="unused parameter 'd'">
+        <args ClangWarningOption="unused-parameter"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="directive:1:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=traffic_light" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="traffic_light.cpp:38:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_ctrl_none port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="traffic_light.cpp:39:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=ns" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="traffic_light.cpp:40:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=ew" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="traffic_light.cpp:41:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=d" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="traffic_light.cpp:42:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=u" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="traffic_light.cpp:43:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=l" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="traffic_light.cpp:44:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="traffic_light" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=r" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="traffic_light.cpp:37:0" msg_body="Inlining function 'rule_1(bool, bool, bool, bool)' into 'traffic_light(bool, bool, bool, bool, bool*, bool*)'">
+        <args Callee="rule_1(bool, bool, bool, bool)" Callee-DebugLoc="File traffic_light.cpp Line 4 Column 0" Caller="traffic_light(bool, bool, bool, bool, bool*, bool*)" Caller-DebugLoc="File traffic_light.cpp Line 37 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="traffic_light.cpp:37:0" msg_body="Inlining function 'rule_2(bool, bool, bool, bool)' into 'traffic_light(bool, bool, bool, bool, bool*, bool*)'">
+        <args Callee="rule_2(bool, bool, bool, bool)" Callee-DebugLoc="File traffic_light.cpp Line 9 Column 0" Caller="traffic_light(bool, bool, bool, bool, bool*, bool*)" Caller-DebugLoc="File traffic_light.cpp Line 37 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="traffic_light.cpp:37:0" msg_body="Inlining function 'rule_3(bool, bool, bool, bool)' into 'traffic_light(bool, bool, bool, bool, bool*, bool*)'">
+        <args Callee="rule_3(bool, bool, bool, bool)" Callee-DebugLoc="File traffic_light.cpp Line 14 Column 0" Caller="traffic_light(bool, bool, bool, bool, bool*, bool*)" Caller-DebugLoc="File traffic_light.cpp Line 37 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="traffic_light.cpp:37:0" msg_body="Inlining function 'rule_4(bool, bool, bool, bool)' into 'traffic_light(bool, bool, bool, bool, bool*, bool*)'">
+        <args Callee="rule_4(bool, bool, bool, bool)" Callee-DebugLoc="File traffic_light.cpp Line 19 Column 0" Caller="traffic_light(bool, bool, bool, bool, bool*, bool*)" Caller-DebugLoc="File traffic_light.cpp Line 37 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="traffic_light.cpp:37:0" msg_body="Inlining function 'rule_5(bool, bool, bool, bool)' into 'traffic_light(bool, bool, bool, bool, bool*, bool*)'">
+        <args Callee="rule_5(bool, bool, bool, bool)" Callee-DebugLoc="File traffic_light.cpp Line 24 Column 0" Caller="traffic_light(bool, bool, bool, bool, bool*, bool*)" Caller-DebugLoc="File traffic_light.cpp Line 37 Column 0"/>
+    </msg>
+</xilinx:hls_fe_msgs>

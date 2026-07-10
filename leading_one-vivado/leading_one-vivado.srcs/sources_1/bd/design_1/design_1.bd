@@ -1,0 +1,67 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x7686F33A7686F33A",
+      "device": "xc7a35tcpg236-1",
+      "gen_directory": "../../../../leading_one-vivado.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "leading_one_0": ""
+    },
+    "ports": {
+      "a": {
+        "type": "data",
+        "direction": "I",
+        "left": "8",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "leading_one": {
+        "type": "data",
+        "direction": "O",
+        "left": "4",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "leading_one_0": {
+        "vlnv": "xilinx.com:hls:leading_one:1.0",
+        "ip_revision": "2114683496",
+        "xci_name": "design_1_leading_one_0_0",
+        "xci_path": "ip\\design_1_leading_one_0_0\\design_1_leading_one_0_0.xci",
+        "inst_hier_path": "leading_one_0",
+        "has_run_ip_tcl": "true"
+      }
+    },
+    "nets": {
+      "a_0_1": {
+        "ports": [
+          "a",
+          "leading_one_0/a"
+        ]
+      },
+      "leading_one_0_ap_return": {
+        "ports": [
+          "leading_one_0/ap_return",
+          "leading_one"
+        ]
+      }
+    }
+  }
+}

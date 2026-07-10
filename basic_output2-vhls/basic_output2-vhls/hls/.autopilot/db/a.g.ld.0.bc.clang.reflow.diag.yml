@@ -1,0 +1,11 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_basic_output2_ir
+Args:            
+  - Callee:          'basic_output2(unsigned int*)'
+    DebugLoc:        { File: basic_output2.cpp, Line: 2, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_basic_output2_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

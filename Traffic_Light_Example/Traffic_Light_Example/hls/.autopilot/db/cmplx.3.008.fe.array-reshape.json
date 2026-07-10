@@ -1,0 +1,17 @@
+{
+  "0": {
+    "basicblocks": 3,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 4,
+    "file": "traffic_light.cpp",
+    "fileloc": 36,
+    "instructions": 34,
+    "memory_accesses": 0,
+    "name": "traffic_light",
+    "stores": {
+      "T": 2
+    },
+    "total_instructions": 34
+  }
+}

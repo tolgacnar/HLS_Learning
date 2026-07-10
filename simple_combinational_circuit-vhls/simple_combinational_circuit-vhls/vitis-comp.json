@@ -1,0 +1,9 @@
+{
+  "name": "simple_combinational_circuit-vhls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": ["..\/hls_config.cfg"],
+    "work_dir": "."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x23A683C023A683C",
+      "device": "xc7a35tcpg236-1",
+      "gen_directory": "../../../../basic_output1-vivado.gen/sources_1/bd/design1_1",
+      "name": "design1_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "basic_output1_0": ""
+    },
+    "ports": {
+      "led": {
+        "type": "data",
+        "direction": "O",
+        "left": "7",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "basic_output1_0": {
+        "vlnv": "xilinx.com:hls:basic_output1:1.0",
+        "ip_revision": "2114675191",
+        "xci_name": "design1_1_basic_output1_0_0",
+        "xci_path": "ip\\design1_1_basic_output1_0_0\\design1_1_basic_output1_0_0.xci",
+        "inst_hier_path": "basic_output1_0",
+        "has_run_ip_tcl": "true"
+      }
+    },
+    "nets": {
+      "basic_output1_0_o": {
+        "ports": [
+          "basic_output1_0/o",
+          "led"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+
+
+================================================================
+== Synthesis Summary Report of 'basic_input_output'
+================================================================
++ General Information: 
+    * Date:           Tue Jun 30 15:59:11 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        basic_input_output-vhls
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35t-cpg236-1
+    
+
+* Performance & Resource Estimates: 
++----------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----+-----+
+|        Modules       | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |   |    |     |
+|        & Loops       | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP| FF| LUT| URAM|
++----------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----+-----+
+|+ basic_input_output  |     -|              -|         -|        1|     -|        no|        0|  0.000|  7.30|     -|   -|  -|   -|    -|
++----------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* Other Ports
++---------+---------+-----------+----------+
+| Port    | Mode    | Direction | Bitwidth |
++---------+---------+-----------+----------+
+| inputs  | ap_none | in        | 8        |
+| outputs | ap_none | out       | 8        |
++---------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+--------+
+| Interface | Type         | Ports  |
++-----------+--------------+--------+
+| ap_rst    | reset        | ap_rst |
+| ap_ctrl   | ap_ctrl_none |        |
++-----------+--------------+--------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+----------------+
+| Argument | Direction | Datatype       |
++----------+-----------+----------------+
+| inputs   | in        | unsigned char  |
+| outputs  | out       | unsigned char* |
++----------+-----------+----------------+
+
+* SW-to-HW Mapping
++----------+--------------+---------+
+| Argument | HW Interface | HW Type |
++----------+--------------+---------+
+| inputs   | inputs       | port    |
+| outputs  | outputs      | port    |
++----------+--------------+---------+
+
+
+================================================================
+== Bind Op Report
+================================================================
+  No bind op info in design
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+-------------------------------+--------------------------------------------------+
+| Type      | Options                       | Location                                         |
++-----------+-------------------------------+--------------------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return | in basic_input_output (basic_input_output.cpp:3) |
+| INTERFACE | mode=ap_none port=outputs     | in basic_input_output (basic_input_output.cpp:4) |
+| INTERFACE | mode=ap_none port=inputs      | in basic_input_output (basic_input_output.cpp:5) |
++-----------+-------------------------------+--------------------------------------------------+
+
+

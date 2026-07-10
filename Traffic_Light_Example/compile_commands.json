@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\Traffic_Light_Example",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=traffic_light",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\Traffic_Light_Example\\traffic_light.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\Traffic_Light_Example\\traffic_light.cpp"
+  },
+  {
+    "directory": "C:\\Users\\tolga\\HLS_Learning\\Traffic_Light_Example",
+    "arguments": [
+      "C:\\AMDDesignTools\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2025.2\\Vitis\\include",
+      "-c",
+      "C:\\Users\\tolga\\HLS_Learning\\Traffic_Light_Example\\traffic_light-tb.cpp"
+    ],
+    "file": "C:\\Users\\tolga\\HLS_Learning\\Traffic_Light_Example\\traffic_light-tb.cpp"
+  }
+]

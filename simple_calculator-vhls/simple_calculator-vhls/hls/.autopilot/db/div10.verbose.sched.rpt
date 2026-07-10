@@ -1,0 +1,110 @@
+
+
+================================================================
+== Vitis HLS Report for 'div10'
+================================================================
+* Date:           Thu Jul  9 18:42:13 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        simple_calculator-vhls
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a35t-cpg236-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  80.00 ns|  4.370 ns|    21.60 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        0|        0|      0 ns|      0 ns|    0|    0|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 0
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 1
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 4.37>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%r_read = read i6 @_ssdm_op_Read.ap_auto.i6, i6 %r" [simple_calculator.cpp:164]   --->   Operation 2 'read' 'r_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%zext_ln166 = zext i6 %r_read" [simple_calculator.cpp:166]   --->   Operation 3 'zext' 'zext_ln166' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (4.37ns)   --->   "%mul_ln166 = mul i13 %zext_ln166, i13 103" [simple_calculator.cpp:166]   --->   Operation 4 'mul' 'mul_ln166' <Predicate = true> <Delay = 4.37> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 4.37> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i2 @_ssdm_op_PartSelect.i2.i13.i32.i32, i13 %mul_ln166, i32 10, i32 11" [simple_calculator.cpp:166]   --->   Operation 5 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%ret_ln166 = ret i2 %trunc_ln" [simple_calculator.cpp:166]   --->   Operation 6 'ret' 'ret_ln166' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 80.000ns, clock uncertainty: 21.600ns.
+
+ <State 1>: 4.370ns
+The critical path consists of the following:
+	wire read operation ('r_read', simple_calculator.cpp:164) on port 'r' (simple_calculator.cpp:164) [2]  (0.000 ns)
+	'mul' operation 13 bit ('mul_ln166', simple_calculator.cpp:166) [4]  (4.370 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

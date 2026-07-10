@@ -1,0 +1,11 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_single_digit_seven_segment_ir
+Args:            
+  - Callee:          'single_digit_seven_segment(ap_uint<8>, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: single_digit_seven_segment.cpp, Line: 4, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_single_digit_seven_segment_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

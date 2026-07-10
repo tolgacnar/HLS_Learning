@@ -1,0 +1,99 @@
+
+
+================================================================
+== Synthesis Summary Report of 'home_alarm_system'
+================================================================
++ General Information: 
+    * Date:           Wed Jul  8 19:37:30 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        home_alarm_system-vhls
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35t-cpg236-1
+    
+
+* Performance & Resource Estimates: 
++---------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----+-----+
+|       Modules       | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |   |    |     |
+|       & Loops       | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP| FF| LUT| URAM|
++---------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----+-----+
+|+ home_alarm_system  |     -|              -|         -|        1|     -|        no|        0|  0.000|  7.30|     -|   -|  -|   -|    -|
++---------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---+----+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* Other Ports
++----------------+---------+-----------+----------+
+| Port           | Mode    | Direction | Bitwidth |
++----------------+---------+-----------+----------+
+| leds           | ap_none | out       | 16       |
+| push_buttons   | ap_none | in        | 5        |
+| sg_data        | ap_none | out       | 8        |
+| sg_enable      | ap_none | out       | 4        |
+| slide_switches | ap_none | in        | 16       |
++----------------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+--------+
+| Interface | Type         | Ports  |
++-----------+--------------+--------+
+| ap_rst    | reset        | ap_rst |
+| ap_ctrl   | ap_ctrl_none |        |
++-----------+--------------+--------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------------+-----------+--------------+
+| Argument       | Direction | Datatype     |
++----------------+-----------+--------------+
+| slide_switches | in        | ap_uint<16>  |
+| push_buttons   | in        | ap_uint<5>   |
+| leds           | out       | ap_uint<16>& |
+| sg_data        | out       | ap_uint<8>&  |
+| sg_enable      | out       | ap_uint<4>&  |
++----------------+-----------+--------------+
+
+* SW-to-HW Mapping
++----------------+----------------+---------+
+| Argument       | HW Interface   | HW Type |
++----------------+----------------+---------+
+| slide_switches | slide_switches | port    |
+| push_buttons   | push_buttons   | port    |
+| leds           | leds           | port    |
+| sg_data        | sg_data        | port    |
+| sg_enable      | sg_enable      | port    |
++----------------+----------------+---------+
+
+
+================================================================
+== Bind Op Report
+================================================================
+  No bind op info in design
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+----------------------------------+-------------------------------------------------+
+| Type      | Options                          | Location                                        |
++-----------+----------------------------------+-------------------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return    | in home_alarm_system (home_alarm_system.cpp:12) |
+| INTERFACE | mode=ap_none port=sg_enable      | in home_alarm_system (home_alarm_system.cpp:13) |
+| INTERFACE | mode=ap_none port=sg_data        | in home_alarm_system (home_alarm_system.cpp:14) |
+| INTERFACE | mode=ap_none port=leds           | in home_alarm_system (home_alarm_system.cpp:15) |
+| INTERFACE | mode=ap_none port=push_buttons   | in home_alarm_system (home_alarm_system.cpp:16) |
+| INTERFACE | mode=ap_none port=slide_switches | in home_alarm_system (home_alarm_system.cpp:17) |
++-----------+----------------------------------+-------------------------------------------------+
+
+

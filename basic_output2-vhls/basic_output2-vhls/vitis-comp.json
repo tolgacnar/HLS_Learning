@@ -1,0 +1,9 @@
+{
+  "name": "basic_output2-vhls",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": ["..\/hls_config.cfg"],
+    "work_dir": "."
+  }
+}

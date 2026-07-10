@@ -1,0 +1,21 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"-321,-138",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_a -pg 1 -lvl 0 -x -20 -y -10 -defaultsOSRD
+preplace port port-id_b -pg 1 -lvl 0 -x -20 -y -40 -defaultsOSRD
+preplace port port-id_c -pg 1 -lvl 0 -x -20 -y 20 -defaultsOSRD
+preplace port port-id_d -pg 1 -lvl 2 -x 230 -y 0 -defaultsOSRD
+preplace inst simple_combinational_0 -pg 1 -lvl 1 -x 110 -y 0 -defaultsOSRD
+preplace netloc simple_combinational_0_d 1 1 1 N 0
+preplace netloc c_0_1 1 0 1 0 10n
+preplace netloc b_0_1 1 0 1 10 -40n
+preplace netloc a_0_1 1 0 1 0 -30n
+levelinfo -pg 1 -20 110 230
+pagesize -pg 1 -db -bbox -sgen -120 -100 310 180
+"
+}
+

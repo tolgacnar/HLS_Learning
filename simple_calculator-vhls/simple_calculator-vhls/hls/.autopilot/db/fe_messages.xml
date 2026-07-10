@@ -1,0 +1,44 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:164:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="div10" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="directive:1:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=simple_calculator" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:229:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_ctrl_none port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:230:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=segment_enable" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:231:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=segment_data" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:233:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=leds" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:234:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=select_digit" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:235:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=code" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:236:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=hex_dec" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:238:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=b" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="simple_calculator.cpp:240:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="simple_calculator" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_none port=a" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="simple_calculator.cpp:228:0" msg_body="Inlining function 'operations(ap_int&lt;5&gt;, ap_int&lt;5&gt;, ap_uint&lt;4&gt;)' into 'simple_calculator(ap_int&lt;5&gt;, ap_int&lt;5&gt;, bool, ap_uint&lt;4&gt;, ap_uint&lt;4&gt;, ap_uint&lt;16&gt;*, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)'">
+        <args Callee="operations(ap_int&lt;5&gt;, ap_int&lt;5&gt;, ap_uint&lt;4&gt;)" Callee-DebugLoc="File simple_calculator.cpp Line 7 Column 0" Caller="simple_calculator(ap_int&lt;5&gt;, ap_int&lt;5&gt;, bool, ap_uint&lt;4&gt;, ap_uint&lt;4&gt;, ap_uint&lt;16&gt;*, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)" Caller-DebugLoc="File simple_calculator.cpp Line 228 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="simple_calculator.cpp:228:0" msg_body="Inlining function 'extract_digits(bool, ap_int&lt;10&gt;, short&amp;, short&amp;, short&amp;, short&amp;)' into 'simple_calculator(ap_int&lt;5&gt;, ap_int&lt;5&gt;, bool, ap_uint&lt;4&gt;, ap_uint&lt;4&gt;, ap_uint&lt;16&gt;*, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)'">
+        <args Callee="extract_digits(bool, ap_int&lt;10&gt;, short&amp;, short&amp;, short&amp;, short&amp;)" Callee-DebugLoc="File simple_calculator.cpp Line 175 Column 0" Caller="simple_calculator(ap_int&lt;5&gt;, ap_int&lt;5&gt;, bool, ap_uint&lt;4&gt;, ap_uint&lt;4&gt;, ap_uint&lt;16&gt;*, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)" Caller-DebugLoc="File simple_calculator.cpp Line 228 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="simple_calculator.cpp:228:0" msg_body="Inlining function 'display_digits(short, short, short, short, ap_uint&lt;4&gt;, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)' into 'simple_calculator(ap_int&lt;5&gt;, ap_int&lt;5&gt;, bool, ap_uint&lt;4&gt;, ap_uint&lt;4&gt;, ap_uint&lt;16&gt;*, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)'">
+        <args Callee="display_digits(short, short, short, short, ap_uint&lt;4&gt;, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)" Callee-DebugLoc="File simple_calculator.cpp Line 121 Column 0" Caller="simple_calculator(ap_int&lt;5&gt;, ap_int&lt;5&gt;, bool, ap_uint&lt;4&gt;, ap_uint&lt;4&gt;, ap_uint&lt;16&gt;*, ap_uint&lt;8&gt;*, ap_uint&lt;4&gt;*)" Caller-DebugLoc="File simple_calculator.cpp Line 228 Column 0"/>
+    </msg>
+</xilinx:hls_fe_msgs>

@@ -1,0 +1,200 @@
+
+
+================================================================
+== Synthesis Summary Report of 'eightbit_adder'
+================================================================
++ General Information: 
+    * Date:           Sun Jul  5 14:32:30 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        8_bit_adder-vhls
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a35t-cpg236-1
+    
+
+* Performance & Resource Estimates: 
++------------------+------+---------------+----------+---------+------+----------+---------+--------+------+------+----+---------+----------+-----+
+|      Modules     | Issue|               | Iteration|         | Trip |          |      Latency     |      |      |    |         |          |     |
+|      & Loops     | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns)  | Slack| BRAM | DSP|    FF   |    LUT   | URAM|
++------------------+------+---------------+----------+---------+------+----------+---------+--------+------+------+----+---------+----------+-----+
+|+ eightbit_adder  |     -|              -|         -|        2|     -|        no|        1|  10.000|  0.45|     -|   -|  3 (~0%)|  87 (~0%)|    -|
++------------------+------+---------------+----------+---------+------+----------+---------+--------+------+------+----+---------+----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* Other Ports
++------+---------+-----------+----------+
+| Port | Mode    | Direction | Bitwidth |
++------+---------+-----------+----------+
+| a0   | ap_none | in        | 1        |
+| a1   | ap_none | in        | 1        |
+| a2   | ap_none | in        | 1        |
+| a3   | ap_none | in        | 1        |
+| a4   | ap_none | in        | 1        |
+| a5   | ap_none | in        | 1        |
+| a6   | ap_none | in        | 1        |
+| a7   | ap_none | in        | 1        |
+| b0   | ap_none | in        | 1        |
+| b1   | ap_none | in        | 1        |
+| b2   | ap_none | in        | 1        |
+| b3   | ap_none | in        | 1        |
+| b4   | ap_none | in        | 1        |
+| b5   | ap_none | in        | 1        |
+| b6   | ap_none | in        | 1        |
+| b7   | ap_none | in        | 1        |
+| cout | ap_vld  | out       | 1        |
+| d0   | ap_vld  | out       | 1        |
+| d1   | ap_vld  | out       | 1        |
+| d2   | ap_vld  | out       | 1        |
+| d3   | ap_vld  | out       | 1        |
+| d4   | ap_vld  | out       | 1        |
+| d5   | ap_vld  | out       | 1        |
+| d6   | ap_vld  | out       | 1        |
+| d7   | ap_vld  | out       | 1        |
++------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------------------------------+
+| Interface | Type       | Ports                             |
++-----------+------------+-----------------------------------+
+| ap_clk    | clock      | ap_clk                            |
+| ap_rst    | reset      | ap_rst                            |
+| ap_ctrl   | ap_ctrl_hs | ap_done ap_idle ap_ready ap_start |
++-----------+------------+-----------------------------------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+----------+
+| Argument | Direction | Datatype |
++----------+-----------+----------+
+| a0       | in        | bool     |
+| a1       | in        | bool     |
+| a2       | in        | bool     |
+| a3       | in        | bool     |
+| a4       | in        | bool     |
+| a5       | in        | bool     |
+| a6       | in        | bool     |
+| a7       | in        | bool     |
+| b0       | in        | bool     |
+| b1       | in        | bool     |
+| b2       | in        | bool     |
+| b3       | in        | bool     |
+| b4       | in        | bool     |
+| b5       | in        | bool     |
+| b6       | in        | bool     |
+| b7       | in        | bool     |
+| d0       | out       | bool*    |
+| d1       | out       | bool*    |
+| d2       | out       | bool*    |
+| d3       | out       | bool*    |
+| d4       | out       | bool*    |
+| d5       | out       | bool*    |
+| d6       | out       | bool*    |
+| d7       | out       | bool*    |
+| cout     | out       | bool*    |
++----------+-----------+----------+
+
+* SW-to-HW Mapping
++----------+--------------+---------+
+| Argument | HW Interface | HW Type |
++----------+--------------+---------+
+| a0       | a0           | port    |
+| a1       | a1           | port    |
+| a2       | a2           | port    |
+| a3       | a3           | port    |
+| a4       | a4           | port    |
+| a5       | a5           | port    |
+| a6       | a6           | port    |
+| a7       | a7           | port    |
+| b0       | b0           | port    |
+| b1       | b1           | port    |
+| b2       | b2           | port    |
+| b3       | b3           | port    |
+| b4       | b4           | port    |
+| b5       | b5           | port    |
+| b6       | b6           | port    |
+| b7       | b7           | port    |
+| d0       | d0           | port    |
+| d0       | d0_ap_vld    | port    |
+| d1       | d1           | port    |
+| d1       | d1_ap_vld    | port    |
+| d2       | d2           | port    |
+| d2       | d2_ap_vld    | port    |
+| d3       | d3           | port    |
+| d3       | d3_ap_vld    | port    |
+| d4       | d4           | port    |
+| d4       | d4_ap_vld    | port    |
+| d5       | d5           | port    |
+| d5       | d5_ap_vld    | port    |
+| d6       | d6           | port    |
+| d6       | d6_ap_vld    | port    |
+| d7       | d7           | port    |
+| d7       | d7_ap_vld    | port    |
+| cout     | cout         | port    |
+| cout     | cout_ap_vld  | port    |
++----------+--------------+---------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++------------------------+-----+--------+------------+-----+------+---------+
+| Name                   | DSP | Pragma | Variable   | Op  | Impl | Latency |
++------------------------+-----+--------+------------+-----+------+---------+
+| + eightbit_adder       | 0   |        |            |     |      |         |
+|   c0_fu_229_p2         |     |        | c0         | xor | auto | 0       |
+|   d0                   |     |        | and_ln4    | and | auto | 0       |
+|   xor_ln4_fu_242_p2    |     |        | xor_ln4    | xor | auto | 0       |
+|   and_ln4_1_fu_248_p2  |     |        | and_ln4_1  | and | auto | 0       |
+|   and_ln4_2_fu_254_p2  |     |        | and_ln4_2  | and | auto | 0       |
+|   d1                   |     |        | or_ln4     | or  | auto | 0       |
+|   c1_fu_267_p2         |     |        | c1         | xor | auto | 0       |
+|   xor_ln4_1_fu_273_p2  |     |        | xor_ln4_1  | xor | auto | 0       |
+|   and_ln4_3_fu_279_p2  |     |        | and_ln4_3  | and | auto | 0       |
+|   and_ln4_4_fu_284_p2  |     |        | and_ln4_4  | and | auto | 0       |
+|   d2                   |     |        | or_ln4_1   | or  | auto | 0       |
+|   c2_fu_297_p2         |     |        | c2         | xor | auto | 0       |
+|   xor_ln4_2_fu_302_p2  |     |        | xor_ln4_2  | xor | auto | 0       |
+|   and_ln4_5_fu_308_p2  |     |        | and_ln4_5  | and | auto | 0       |
+|   and_ln4_6_fu_314_p2  |     |        | and_ln4_6  | and | auto | 0       |
+|   d3                   |     |        | or_ln4_2   | or  | auto | 0       |
+|   c3_fu_327_p2         |     |        | c3         | xor | auto | 0       |
+|   xor_ln4_3_fu_333_p2  |     |        | xor_ln4_3  | xor | auto | 0       |
+|   and_ln4_7_fu_339_p2  |     |        | and_ln4_7  | and | auto | 0       |
+|   and_ln4_8_fu_345_p2  |     |        | and_ln4_8  | and | auto | 0       |
+|   d4                   |     |        | or_ln4_3   | or  | auto | 0       |
+|   c4_fu_358_p2         |     |        | c4         | xor | auto | 0       |
+|   xor_ln4_4_fu_364_p2  |     |        | xor_ln4_4  | xor | auto | 0       |
+|   and_ln4_9_fu_370_p2  |     |        | and_ln4_9  | and | auto | 0       |
+|   and_ln4_10_fu_376_p2 |     |        | and_ln4_10 | and | auto | 0       |
+|   d5                   |     |        | or_ln4_4   | or  | auto | 0       |
+|   c5_fu_389_p2         |     |        | c5         | xor | auto | 0       |
+|   xor_ln4_5_fu_395_p2  |     |        | xor_ln4_5  | xor | auto | 0       |
+|   and_ln4_11_fu_401_p2 |     |        | and_ln4_11 | and | auto | 0       |
+|   and_ln4_12_fu_407_p2 |     |        | and_ln4_12 | and | auto | 0       |
+|   d6                   |     |        | or_ln4_5   | or  | auto | 0       |
+|   c6_fu_420_p2         |     |        | c6         | xor | auto | 0       |
+|   xor_ln4_6_fu_426_p2  |     |        | xor_ln4_6  | xor | auto | 0       |
+|   and_ln4_13_fu_432_p2 |     |        | and_ln4_13 | and | auto | 0       |
+|   and_ln4_14_fu_438_p2 |     |        | and_ln4_14 | and | auto | 0       |
+|   d7                   |     |        | or_ln4_6   | or  | auto | 0       |
+|   cout                 |     |        | c7         | xor | auto | 0       |
++------------------------+-----+--------+------------+-----+------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+  No pragmas found
+

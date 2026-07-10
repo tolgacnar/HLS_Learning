@@ -1,0 +1,127 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xD7D14BE0D7D14BE",
+      "device": "xc7a35tcpg236-1",
+      "gen_directory": "../../../../traffic_light-vivado.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "traffic_light_0": ""
+    },
+    "ports": {
+      "r": {
+        "type": "data",
+        "direction": "I",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "l": {
+        "type": "data",
+        "direction": "I",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "u": {
+        "type": "data",
+        "direction": "I",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "d": {
+        "type": "data",
+        "direction": "I",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "ew": {
+        "type": "data",
+        "direction": "O",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "ns": {
+        "type": "data",
+        "direction": "O",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "traffic_light_0": {
+        "vlnv": "xilinx.com:hls:traffic_light:1.0",
+        "ip_revision": "2114680670",
+        "xci_name": "design_1_traffic_light_0_0",
+        "xci_path": "ip\\design_1_traffic_light_0_0\\design_1_traffic_light_0_0.xci",
+        "inst_hier_path": "traffic_light_0",
+        "has_run_ip_tcl": "true"
+      }
+    },
+    "nets": {
+      "d_0_1": {
+        "ports": [
+          "d",
+          "traffic_light_0/d"
+        ]
+      },
+      "l_0_1": {
+        "ports": [
+          "l",
+          "traffic_light_0/l"
+        ]
+      },
+      "r_0_1": {
+        "ports": [
+          "r",
+          "traffic_light_0/r"
+        ]
+      },
+      "traffic_light_0_ew": {
+        "ports": [
+          "traffic_light_0/ew",
+          "ew"
+        ]
+      },
+      "traffic_light_0_ns": {
+        "ports": [
+          "traffic_light_0/ns",
+          "ns"
+        ]
+      },
+      "u_0_1": {
+        "ports": [
+          "u",
+          "traffic_light_0/u"
+        ]
+      }
+    }
+  }
+}

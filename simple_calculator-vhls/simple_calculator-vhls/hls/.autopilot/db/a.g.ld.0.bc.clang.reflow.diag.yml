@@ -1,0 +1,209 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 203, Column: 13 }
+Function:        _Z14extract_digitsb6ap_intILi10EERsS1_S1_S1_
+Args:            
+  - Callee:          'div10(ap_uint<10>)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 163, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'extract_digits(bool, ap_int<10>, short&, short&, short&, short&)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 175, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 136, Column: 19 }
+Function:        _Z14display_digitsssss7ap_uintILi4EEPS_ILi8EEPS0_
+Args:            
+  - Callee:          'seven_segment_digit_code(short)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'display_digits(short, short, short, short, ap_uint<4>, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 121, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 248, Column: 1 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'display_digits(short, short, short, short, ap_uint<4>, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 121, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 244, Column: 8 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'operations(ap_int<5>, ap_int<5>, ap_uint<4>)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 247, Column: 1 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'extract_digits(bool, ap_int<10>, short&, short&, short&, short&)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 175, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 195, Column: 13 }
+Function:        _Z14extract_digitsb6ap_intILi10EERsS1_S1_S1_
+Args:            
+  - Callee:          'div10(ap_uint<10>)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 163, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'extract_digits(bool, ap_int<10>, short&, short&, short&, short&)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 175, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 134, Column: 19 }
+Function:        _Z14display_digitsssss7ap_uintILi4EEPS_ILi8EEPS0_
+Args:            
+  - Callee:          'seven_segment_digit_code(short)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'display_digits(short, short, short, short, ap_uint<4>, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 121, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 244, Column: 8 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'operations(ap_int<5>, ap_int<5>, ap_uint<4>)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 247, Column: 1 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'extract_digits(bool, ap_int<10>, short&, short&, short&, short&)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 175, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 248, Column: 1 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'display_digits(short, short, short, short, ap_uint<4>, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 121, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_simple_calculator_ir
+Args:            
+  - Callee:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_simple_calculator_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'operations(ap_int<5>, ap_int<5>, ap_uint<4>)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 7, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'extract_digits(bool, ap_int<10>, short&, short&, short&, short&)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 175, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'display_digits(short, short, short, short, ap_uint<4>, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 121, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 195, Column: 13 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'div10(ap_uint<10>)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 163, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: simple_calculator.cpp, Line: 134, Column: 19 }
+Function:        _Z17simple_calculator6ap_intILi5EES0_b7ap_uintILi4EES2_PS1_ILi16EEPS1_ILi8EEPS2_
+Args:            
+  - Callee:          'seven_segment_digit_code(short)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)'
+    DebugLoc:        { File: simple_calculator.cpp, Line: 228, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

@@ -1,0 +1,1 @@
+xsim {home_alarm_system} -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=home_alarm_system_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -autoloadwcfg -tclbatch {home_alarm_system.tcl}

@@ -1,0 +1,7 @@
+<pragmas>
+<pragma file="simple_combinational_circuit.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="simple_combinational_circuit" mode="ap_ctrl_none" name="ap_ctrl_none"/>
+<pragma file="simple_combinational_circuit.cpp" line="4" pragmaType="interface" parentfunction="simple_combinational_circuit" mode="ap_none" port="a" name="" register="0"/>
+<pragma file="simple_combinational_circuit.cpp" line="5" pragmaType="interface" parentfunction="simple_combinational_circuit" mode="ap_none" port="b" name="" register="0"/>
+<pragma file="simple_combinational_circuit.cpp" line="6" pragmaType="interface" parentfunction="simple_combinational_circuit" mode="ap_none" port="c" name="" register="0"/>
+<pragma file="simple_combinational_circuit.cpp" line="7" pragmaType="interface" parentfunction="simple_combinational_circuit" mode="ap_none" port="d" name="" register="0"/>
+</pragmas>
